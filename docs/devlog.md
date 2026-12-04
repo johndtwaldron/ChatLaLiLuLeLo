@@ -8052,7 +8052,7 @@ GitHub Secrets → workflow env → build process → bundled variables → Voic
    - GitHub repository → Settings → Secrets and variables → Actions
 2. **Add New Repository Secret**:
    - Name: `ELEVENLABS_API_KEY`
-   - Value: `sk_5eae940da80494d2c840d7009bd1d05026854789c608add1`
+   - Value: `STRIPE_SECRET_KEY_PLACEHOLDER`
 3. **Automatic Integration**:
    - Workflow will pull secret during build process
    - API key securely bundled into production deployment
